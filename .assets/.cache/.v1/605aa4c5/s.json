@@ -1,1 +1,1 @@
-{"run":"51283459590","url":"","port":"","health":"","restarts":0,"up":20718,"ts":1798034161,"status":"running","err":"Traceback (most recent call last):","next":"ArthurBARBU/assets-605aa4c5","next_ts":1798034161}
+{"run":"51283459590","url":"","port":"","health":"","restarts":0,"up":21004,"ts":1798034447,"status":"stopped","err":"Traceback (most recent call last):","next":"ArthurBARBU/assets-605aa4c5","next_ts":1798034161}
